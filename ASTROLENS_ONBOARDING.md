@@ -71,7 +71,7 @@ Antes de compilar o projeto, garanta que sua máquina possui as ferramentas exat
 
 ## 🚀 3. Passo a Passo Completo (Setup Local)
 
-### Passo 1: Subir o Backend Mockado (Infraestrutura)
+### 1: Subir o Backend Mockado (Infraestrutura)
 Para não ter problemas de sessão e Proxy SSL com o Okta de Staging, você deve rodar todo o ecossistema (MySQL, Kafka, GMS, etc) no seu computador.
 Abra o terminal na raiz do projeto (`astrolens/`) e rode:
 ```bash
@@ -79,7 +79,7 @@ Abra o terminal na raiz do projeto (`astrolens/`) e rode:
 ```
 *Isso vai baixar todas as imagens Docker. A primeira vez que rodar vai demorar bastante. Verifique no comando `docker ps` se os containers estão "Healthy".*
 
-### Passo 2: Rodar o Frontend React (Modo Desenvolvimento / Vite)
+### 2: Rodar o Frontend React (Modo Desenvolvimento / Vite)
 Com a infra rodando pelo Docker, você vai desenvolver a interface localmente usando Hot-Reload (Vite).
 Navegue até a pasta do Frontend:
 ```bash
