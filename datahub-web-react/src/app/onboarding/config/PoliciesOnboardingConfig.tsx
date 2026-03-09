@@ -2,6 +2,7 @@ import { Typography } from 'antd';
 import React from 'react';
 
 import { OnboardingStep } from '@app/onboarding/OnboardingStep';
+import astrolensTheme from '@src/astrolens-plugins/theme';
 
 export const POLICIES_INTRO_ID = 'policies-intro';
 export const POLICIES_CREATE_POLICY_ID = 'policies-create-policy';
@@ -13,7 +14,7 @@ export const PoliciesOnboardingConfig: OnboardingStep[] = [
         content: (
             <Typography.Paragraph>
                 <p>
-                    Welcome to DataHub <strong>Policies</strong>!
+                    Welcome to {astrolensTheme.content.title} <strong>Policies</strong>!
                 </p>
                 <p>
                     In most cases, <strong>Roles</strong> are the best option for granting privileges to DataHub users.

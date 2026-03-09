@@ -2,6 +2,7 @@ import { Typography } from 'antd';
 import React from 'react';
 
 import { OnboardingStep } from '@app/onboarding/OnboardingStep';
+import astrolensTheme from '@src/astrolens-plugins/theme';
 
 export const ROLES_INTRO_ID = 'roles-intro';
 
@@ -12,7 +13,7 @@ export const RolesOnboardingConfig: OnboardingStep[] = [
         content: (
             <Typography.Paragraph>
                 <p>
-                    Welcome to DataHub <strong>Roles</strong>!
+                    Welcome to {astrolensTheme.content.title} <strong>Roles</strong>!
                 </p>
                 <p>
                     <strong>Roles</strong> are the recommended way to manage permissions on DataHub.

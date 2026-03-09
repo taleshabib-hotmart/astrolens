@@ -2,12 +2,12 @@ import React from 'react';
 import styled from 'styled-components';
 
 import { useUserContext } from '@app/context/useUserContext';
-import { getGreetingText } from '@app/homeV2/reference/header/getGreetingText';
+import { useShowNavBarRedesign } from '@src/app/useShowNavBarRedesign';
 import { useEntityRegistry } from '@app/useEntityRegistry';
 import { PageTitle } from '@src/alchemy-components';
-import { useShowNavBarRedesign } from '@src/app/useShowNavBarRedesign';
 
 import { EntityType } from '@types';
+import { getGreetingText } from '@src/astrolens-plugins/getGreetingText';
 
 const TitleWrapper = styled.div`
     padding: 20px 20px 0 20px;
@@ -46,12 +46,10 @@ export const GreetingText = ({ role }: { role?: string | null }) => {
     if (showNavBarRedesign) {
         return (
             <TitleWrapper>
-                {!!user && (
-                    <PageTitle
-                        title={`${greetingText}, ${entityRegistry.getDisplayName(EntityType.CorpUser, user)}`}
-                        subTitle={role}
-                    />
-                )}
+                <PageTitle
+                    title={`${greetingText}, ${entityRegistry.getDisplayName(EntityType.CorpUser, user)}`}
+                    subTitle={role}
+                />
             </TitleWrapper>
         );
     }

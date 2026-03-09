@@ -8,7 +8,7 @@ import { useShowHomePageRedesign } from '@app/homeV3/context/hooks/useShowHomePa
 import { useIsHomePage } from '@app/shared/useIsHomePage';
 import analytics, { EventType } from '@src/app/analytics';
 
-import DatahubCoreLogo from '@images/datahub_core.svg?react';
+import astrolensTheme from '@src/astrolens-plugins/theme';
 
 const Container = styled.div`
     display: flex;
@@ -70,7 +70,11 @@ export default function NavBarHeader({ logotype }: Props) {
         <Container>
             <StyledLink to="/" onClick={handleLogoClick} data-testid="nav-bar-home-logo">
                 <Logotype>{logotype}</Logotype>
-                {!isCollapsed && <DatahubCoreLogo />}
+                {!isCollapsed && (
+                    <span style={{ fontWeight: 700, fontSize: '22px', color: 'inherit', letterSpacing: '0.5px' }}>
+                        {astrolensTheme.content.title}
+                    </span>
+                )}
             </StyledLink>
             {!isCollapsed && <NavBarToggler />}
         </Container>

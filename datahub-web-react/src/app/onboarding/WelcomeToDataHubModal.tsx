@@ -14,9 +14,11 @@ import {
 
 import welcomeModalHomeScreenshot from '@images/welcome-modal-home-screenshot.png';
 
+import astrolensTheme from '@src/astrolens-plugins/theme';
+
 const SLIDE_DURATION_MS = 10000;
 const DATAHUB_DOCS_URL = 'https://docs.datahub.com/docs/category/features';
-const WELCOME_TO_DATAHUB_MODAL_TITLE = 'Welcome to DataHub';
+const WELCOME_TO_DATAHUB_MODAL_TITLE = `Welcome to ${astrolensTheme.content.title}`;
 const SKIP_WELCOME_MODAL_KEY = 'skipWelcomeModal';
 
 interface VideoSources {

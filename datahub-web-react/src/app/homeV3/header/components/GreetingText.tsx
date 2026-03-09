@@ -4,11 +4,11 @@ import styled from 'styled-components';
 
 import { useUserContext } from '@app/context/useUserContext';
 import { useUserPersonaTitle } from '@app/homeV2/persona/useUserPersona';
-import { getGreetingText } from '@app/homeV2/reference/header/getGreetingText';
 import { useAppConfig } from '@app/useAppConfig';
 import { useEntityRegistryV2 } from '@app/useEntityRegistry';
 
 import { EntityType } from '@types';
+import { getGreetingText } from '@src/astrolens-plugins/getGreetingText';
 
 const Container = styled.div`
     // FYI: horizontal 8px padding to align with the search bar's input as it has a wrapper on focus.

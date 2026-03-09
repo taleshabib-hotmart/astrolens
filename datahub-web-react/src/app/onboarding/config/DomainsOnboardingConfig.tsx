@@ -2,6 +2,7 @@ import { Typography } from 'antd';
 import React from 'react';
 
 import { OnboardingStep } from '@app/onboarding/OnboardingStep';
+import astrolensTheme from '@src/astrolens-plugins/theme';
 
 export const DOMAINS_INTRO_ID = 'domains-intro';
 export const DOMAINS_CREATE_DOMAIN_ID = 'domains-create-domain';
@@ -13,7 +14,7 @@ export const DomainsOnboardingConfig: OnboardingStep[] = [
         content: (
             <Typography.Paragraph>
                 <p>
-                    Welcome to DataHub <strong>Domains</strong>!
+                    Welcome to {astrolensTheme.content.title} <strong>Domains</strong>!
                 </p>
                 <p>
                     <strong>Domains</strong> are collections of related data assets associated with a specific part of

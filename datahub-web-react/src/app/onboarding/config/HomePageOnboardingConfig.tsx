@@ -3,6 +3,7 @@ import React from 'react';
 
 import { ANTD_GRAY } from '@app/entity/shared/constants';
 import { OnboardingStep } from '@app/onboarding/OnboardingStep';
+import astrolensTheme from '@src/astrolens-plugins/theme';
 
 import dataHubFlowDiagram from '@images/datahub-flow-diagram-light.png';
 
@@ -28,9 +29,9 @@ export const HomePageOnboardingConfig: OnboardingStep[] = [
                     style={{ marginLeft: '50px' }}
                     src={dataHubFlowDiagram}
                 />
-                <Typography.Title level={3}>Welcome to DataHub Core! 👋</Typography.Title>
+                <Typography.Title level={3}>Welcome to {astrolensTheme.content.title} Core! 👋</Typography.Title>
                 <Typography.Paragraph style={{ lineHeight: '22px' }}>
-                    <strong>DataHub</strong> helps you discover and organize the important data within your
+                    <strong>{astrolensTheme.content.title}</strong> helps you discover and organize the important data within your
                     organization. You can:
                 </Typography.Paragraph>
                 <Typography.Paragraph style={{ lineHeight: '24px' }}>

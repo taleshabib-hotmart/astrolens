@@ -2,6 +2,7 @@ import { Typography } from 'antd';
 import React from 'react';
 
 import { OnboardingStep } from '@app/onboarding/OnboardingStep';
+import astrolensTheme from '@src/astrolens-plugins/theme';
 
 export const USERS_INTRO_ID = 'users-intro';
 export const USERS_SSO_ID = 'users-sso';
@@ -15,7 +16,7 @@ export const UsersOnboardingConfig: OnboardingStep[] = [
         content: (
             <Typography.Paragraph>
                 <p>
-                    Welcome to DataHub <strong>Users</strong>!
+                    Welcome to {astrolensTheme.content.title} <strong>Users</strong>!
                 </p>
                 <p>
                     There are a few different ways to onboard new <strong>Users</strong> onto DataHub.

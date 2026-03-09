@@ -5,7 +5,7 @@ plugins {
 apply from: "../gradle/coverage/python-coverage.gradle"
 
 ext {
-  python_executable = 'python3'
+  python_executable = 'python3.10'
   venv_name = 'venv'
   // Constrain setuptools<82 in build isolation environments (e.g. when building flatdict from source)
   uv_build_constraints = '--build-constraint build-constraints.txt'
